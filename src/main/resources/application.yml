@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+github:
+  token: YOUR_ACCESS_TOKEN
+  org: ORG_NAME
+  base-url: https://api.github.com
